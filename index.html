@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FDF8F0">
+<title>Cozy Korean Food — Bonus Color Guide | Studio Hanok</title>
+<meta name="description" content="Finished color examples, cozy food notes, and marker palette ideas for all 30 pages of the Cozy Korean Food Coloring Book by Studio Hanok.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23FDF8F0'/><path d='M10 32h44c0 12-10 20-22 20S10 44 10 32z' fill='%23D95D39'/><path d='M22 24c0-6 4-8 4-12M32 24c0-6 4-8 4-12M42 24c0-6 4-8 4-12' stroke='%234A3423' stroke-width='3' stroke-linecap='round' fill='none'/></svg>">
+<style>
+:root {
+  --cream: #FDF8F0;
+  --card: #FFFDF8;
+  --espresso: #4A3423;
+  --brown: #7A5A40;
+  --text: #5E4A3A;
+  --muted: #907A68;
+  --line: #EADBC6;
+  --coral: #D95D39;
+  --coral-soft: #F8E1D6;
+  --gold: #E3A84C;
+  --sage: #728F55;
+  --shadow: 0 8px 24px rgba(74, 52, 35, .09);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Apple SD Gothic Neo", "Malgun Gothic", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+html.no-scroll, html.no-scroll body { overflow: hidden; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 520px at 50% -140px, #FFF4E2 0%, rgba(255, 244, 226, 0) 70%),
+    var(--cream);
+  color: var(--espresso);
+  font-family: var(--sans);
+  line-height: 1.5;
+}
+img { max-width: 100%; }
+button { font: inherit; color: inherit; }
+
+/* ---------- hero ---------- */
+.hero { padding: 44px 20px 22px; text-align: center; }
+.hero-inner { max-width: 760px; margin: 0 auto; }
+.eyebrow {
+  margin: 0 0 12px; color: var(--coral); font-size: .72rem; font-weight: 800;
+  letter-spacing: .2em; text-transform: uppercase;
+}
+.hero h1 {
+  margin: 0; font-family: var(--serif); font-weight: 700;
+  font-size: clamp(2.15rem, 8vw, 3.6rem); line-height: 1.05; letter-spacing: -.01em;
+}
+.hero h1 span { display: block; font-style: italic; font-weight: 400; color: var(--coral); font-size: .52em; margin-top: .22em; letter-spacing: .01em; }
+.hero .sub { margin: 16px auto 0; max-width: 560px; font-size: 1.02rem; color: var(--text); }
+.hero .hint { margin: 8px auto 0; max-width: 560px; font-size: .88rem; color: var(--muted); }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 18px; }
+.chips span {
+  display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--card);
+  font-size: .76rem; font-weight: 600; color: var(--brown);
+}
+.chips span::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--coral); }
+
+/* ---------- filters ---------- */
+.filters {
+  position: sticky; top: 0; z-index: 20; margin-top: 6px;
+  background: rgba(253, 248, 240, .93);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.filters-inner {
+  display: flex; gap: 8px; max-width: 1180px; margin: 0 auto;
+  padding: 12px 16px; overflow-x: auto; scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.filters-inner::-webkit-scrollbar { display: none; }
+.pill {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: 7px;
+  padding: 8px 14px; border-radius: 999px; border: 1.5px solid var(--line);
+  background: var(--card); font-size: .84rem; font-weight: 700; color: var(--espresso);
+  cursor: pointer; white-space: nowrap; transition: background .16s, border-color .16s, color .16s, transform .16s;
+}
+.pill:hover { border-color: var(--coral); }
+.pill:active { transform: scale(.97); }
+.pill.active { background: var(--coral); border-color: var(--coral); color: #FFF9F0; }
+.pill .cnt {
+  font-size: .7rem; font-weight: 700; padding: 1px 7px; border-radius: 999px;
+  background: rgba(74, 52, 35, .08); color: inherit;
+}
+.pill.active .cnt { background: rgba(255, 255, 255, .24); }
+.pdot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.pill.active .pdot { background: #FFF3E0 !important; }
+
+/* ---------- grid + cards ---------- */
+main { padding: 22px 16px 12px; }
+.grid {
+  display: grid; gap: 22px; max-width: 1180px; margin: 0 auto;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
+}
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 24px;
+  overflow: hidden; box-shadow: var(--shadow); cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease;
+  scroll-margin-top: 76px;
+  -webkit-tap-highlight-color: transparent;
+}
+.card[hidden] { display: none; }
+.card:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(74, 52, 35, .14); }
+.card:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+.thumb { position: relative; aspect-ratio: 1 / 1; background: #FBF2E4; overflow: hidden; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.card:hover .thumb img { transform: scale(1.025); }
+.badge {
+  position: absolute; top: 12px; left: 12px; padding: 5px 11px; border-radius: 999px;
+  background: rgba(74, 52, 35, .86); color: #FFF7EA; font-size: .74rem; font-weight: 800;
+  letter-spacing: .06em; text-transform: uppercase;
+}
+.zoom {
+  position: absolute; right: 12px; bottom: 12px; padding: 5px 10px; border-radius: 999px;
+  background: rgba(253, 248, 240, .92); color: var(--espresso); font-size: .7rem; font-weight: 700;
+  box-shadow: 0 2px 8px rgba(74, 52, 35, .16);
+}
+.zoom::before { content: "\2922  "; }
+.body { padding: 16px 18px 18px; }
+.part { margin: 0; font-size: .66rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.p-street { color: #C65533; }
+.p-cafe { color: #B25E70; }
+.p-home { color: #66834B; }
+.p-late { color: #4C6078; }
+.title { margin: 4px 0 1px; font-family: var(--serif); font-size: 1.32rem; line-height: 1.22; }
+.ko { margin: 0 0 9px; font-size: .96rem; font-weight: 600; color: var(--brown); }
+.desc { margin: 0 0 14px; font-size: .9rem; line-height: 1.58; color: var(--text); }
+.palette { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 0; padding: 0; }
+.palette li { display: flex; align-items: center; gap: 7px; }
+.dot {
+  width: 20px; height: 20px; border-radius: 50%; flex: 0 0 auto;
+  box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .55), 0 0 0 1px rgba(74, 52, 35, .14);
+}
+.sw { display: flex; flex-direction: column; line-height: 1.16; }
+.sw b { font-size: .7rem; font-weight: 700; color: var(--espresso); }
+.sw i { font-style: normal; font-size: .64rem; color: var(--muted); font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+
+.empty { text-align: center; padding: 60px 20px; color: var(--muted); }
+
+/* ---------- footer ---------- */
+footer { margin-top: 26px; padding: 30px 20px 46px; text-align: center; border-top: 1px solid var(--line); color: var(--brown); }
+footer .f-title { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 1.12rem; color: var(--espresso); }
+footer p { margin: 6px auto 0; max-width: 560px; font-size: .84rem; }
+footer .small { color: var(--muted); font-size: .78rem; }
+
+/* ---------- lightbox ---------- */
+.lightbox {
+  position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column;
+  background: rgba(37, 25, 17, .96); color: #FCF4E7; overflow-y: auto; overscroll-behavior: contain;
+  opacity: 0; transition: opacity .18s ease;
+}
+.lightbox.open { opacity: 1; }
+.lb-figure { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; padding: 60px 14px 8px; margin: 0; }
+.lb-figure img {
+  display: block; max-width: min(94vw, 560px); max-height: 56vh; width: auto; height: auto;
+  border-radius: 18px; box-shadow: 0 24px 60px rgba(0, 0, 0, .45); background: #FBF2E4;
+}
+.lb-info { width: 100%; max-width: 600px; margin: 0 auto; padding: 14px 22px 46px; }
+.lb-count { margin: 0 0 6px; font-size: .74rem; font-weight: 800; letter-spacing: .18em; color: #E9A184; text-transform: uppercase; }
+.lb-info h2 { margin: 0; font-family: var(--serif); font-size: 1.72rem; line-height: 1.15; color: #FFF9EE; }
+.lb-ko { margin: 4px 0 0; font-size: 1.02rem; font-weight: 600; color: #E4CFB6; }
+.lb-part { margin: 8px 0 0; font-size: .7rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #D99F82; }
+.lb-desc { margin: 12px 0 0; font-size: .96rem; line-height: 1.66; color: #EFE4D4; }
+.lb-palette { list-style: none; display: flex; flex-wrap: wrap; gap: 11px 18px; margin: 16px 0 0; padding: 16px 0 0; border-top: 1px solid rgba(252, 244, 231, .16); }
+.lb-palette li { display: flex; align-items: center; gap: 8px; }
+.lb-palette .dot { width: 24px; height: 24px; box-shadow: inset 0 0 0 1.5px rgba(255, 255, 255, .5), 0 0 0 1px rgba(0, 0, 0, .25); }
+.lb-palette .sw b { color: #FBF2E4; font-size: .78rem; }
+.lb-palette .sw i { color: #C9B29B; font-size: .68rem; }
+.lb-tip { margin: 20px 0 0; font-size: .74rem; color: #B79E86; text-align: center; }
+
+.lb-btn {
+  position: fixed; z-index: 102; display: inline-flex; align-items: center; justify-content: center;
+  width: 46px; height: 46px; border-radius: 50%; border: 1px solid rgba(252, 244, 231, .3);
+  background: rgba(252, 244, 231, .13); color: #FCF4E7; cursor: pointer;
+  -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  transition: background .15s, transform .15s; padding: 0; line-height: 1;
+}
+.lb-btn:hover { background: rgba(252, 244, 231, .26); }
+.lb-btn:active { transform: scale(.94); }
+.lb-btn:focus-visible { outline: 2px solid #F0A58B; outline-offset: 2px; }
+.lb-close { top: max(12px, env(safe-area-inset-top)); right: 12px; font-size: 1.7rem; }
+.lb-close span { display: block; margin-top: -3px; }
+.lb-prev { top: 30vh; left: 8px; font-size: 1.9rem; }
+.lb-next { top: 30vh; right: 8px; font-size: 1.9rem; }
+.lb-prev span, .lb-next span { display: block; margin-top: -4px; }
+
+@media (min-width: 920px) {
+  .hero { padding-top: 60px; }
+  main { padding: 28px 24px 16px; }
+  .lightbox { flex-direction: row; align-items: center; justify-content: center; gap: 30px; padding: 40px 70px; opacity: 0; }
+  .lb-figure { flex: 1 1 auto; padding: 0; min-width: 0; }
+  .lb-figure img { max-width: 100%; max-height: 86vh; max-width: min(100%, 86vh); }
+  .lb-info { flex: 0 0 400px; max-width: 420px; padding: 0; margin: 0; max-height: 86vh; overflow-y: auto; }
+  .lb-prev, .lb-next { top: 50%; transform: translateY(-50%); }
+  .lb-prev { left: 16px; }
+  .lb-next { right: 16px; }
+  .lb-prev:active, .lb-next:active { transform: translateY(-50%) scale(.94); }
+  .lb-tip { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">Studio Hanok · Bonus Color Guide</p>
+    <h1>Cozy Korean Food <span>Color Guide</span></h1>
+    <p class="sub">Finished color examples for all 30 pages of your coloring book — with cozy food notes and marker palette ideas.</p>
+    <p class="hint">Find the page number in your book, tap the matching card, and let the colors inspire you.</p>
+    <div class="chips" aria-hidden="true">
+      <span>30 full-color pages</span><span>Palette ideas</span><span>Tap to zoom</span>
+    </div>
+  </div>
+</header>
+
+<nav class="filters" aria-label="Filter by chapter">
+  <div class="filters-inner" id="filters">
+    <button class="pill active" type="button" data-part="all" aria-pressed="true">All <span class="cnt">30</span></button>
+      <button class="pill" type="button" data-part="street" aria-pressed="false"><span class="pdot" style="background:#D95D39"></span>Street Food <span class="cnt">8</span></button>
+      <button class="pill" type="button" data-part="cafe" aria-pressed="false"><span class="pdot" style="background:#C4707F"></span>Cafe &amp; Desserts <span class="cnt">9</span></button>
+      <button class="pill" type="button" data-part="home" aria-pressed="false"><span class="pdot" style="background:#728F55"></span>Home Meals <span class="cnt">8</span></button>
+      <button class="pill" type="button" data-part="late" aria-pressed="false"><span class="pdot" style="background:#51657C"></span>Late-Night <span class="cnt">5</span></button>
+  </div>
+</nav>
+
+<main>
+  <section class="grid" id="grid" aria-label="Color reference gallery">
+    <article class="card" data-no="01" data-part="street" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 01 — Bunsik Spread · 분식 한 상. Open color reference.">
+  <div class="thumb">
+    <img src="images/01.jpg" alt="Finished color example: Bunsik Spread (분식 한 상)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 01</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-street">Street Food</p>
+    <h2 class="title">Bunsik Spread</h2>
+    <p class="ko" lang="ko">분식 한 상</p>
+    <p class="desc">Korea&#x27;s favorite after-school table: chewy rice cakes and fish cakes glow in glossy gochujang red, with golden fried snacks, sesame-flecked gimbap, and warm fish-cake broth to balance the plate.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D8452B"></span><span class="sw"><b>Gochujang Red</b><i>#D8452B</i></span></li>
+          <li><span class="dot" style="background:#E3A24A"></span><span class="sw"><b>Golden Fry</b><i>#E3A24A</i></span></li>
+          <li><span class="dot" style="background:#6E9A4E"></span><span class="sw"><b>Gimbap Green</b><i>#6E9A4E</i></span></li>
+          <li><span class="dot" style="background:#C98F55"></span><span class="sw"><b>Fish Cake Tan</b><i>#C98F55</i></span></li>
+          <li><span class="dot" style="background:#F7F1E3"></span><span class="sw"><b>Rice Cream</b><i>#F7F1E3</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="02" data-part="street" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 02 — Bungeoppang Winter Cart · 겨울 붕어빵 &amp; 국화빵 수레. Open color reference.">
+  <div class="thumb">
+    <img src="images/02.jpg" alt="Finished color example: Bungeoppang Winter Cart (겨울 붕어빵 &amp; 국화빵 수레)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 02</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-street">Street Food</p>
+    <h2 class="title">Bungeoppang Winter Cart</h2>
+    <p class="ko" lang="ko">겨울 붕어빵 &amp; 국화빵 수레</p>
+    <p class="desc">Golden carp-shaped bungeoppang hide sweet red bean or custard cream inside crisp waffle shells; tiny chrysanthemum cakes brown in the same iron while snow-blue winter air cools the cart.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D99A52"></span><span class="sw"><b>Pastry Gold</b><i>#D99A52</i></span></li>
+          <li><span class="dot" style="background:#F4DDA6"></span><span class="sw"><b>Custard Cream</b><i>#F4DDA6</i></span></li>
+          <li><span class="dot" style="background:#9E6B43"></span><span class="sw"><b>Chestnut Brown</b><i>#9E6B43</i></span></li>
+          <li><span class="dot" style="background:#C8553D"></span><span class="sw"><b>Awning Red</b><i>#C8553D</i></span></li>
+          <li><span class="dot" style="background:#BFD9E0"></span><span class="sw"><b>Snow Blue</b><i>#BFD9E0</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="03" data-part="street" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 03 — Cheese Hot Dog &amp; Sotteok Sotteok · 한국식 치즈 핫도그 &amp; 소떡소떡. Open color reference.">
+  <div class="thumb">
+    <img src="images/03.jpg" alt="Finished color example: Cheese Hot Dog &amp; Sotteok Sotteok (한국식 치즈 핫도그 &amp; 소떡소떡)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 03</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-street">Street Food</p>
+    <h2 class="title">Cheese Hot Dog &amp; Sotteok Sotteok</h2>
+    <p class="ko" lang="ko">한국식 치즈 핫도그 &amp; 소떡소떡</p>
+    <p class="desc">Mozzarella-stuffed corn dogs wear a shaggy golden crumb coat, often dusted with sugar, while glazed rice-cake-and-sausage skewers and a tall lemonade keep the snack break sweet and tangy.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#DDA056"></span><span class="sw"><b>Crumb Gold</b><i>#DDA056</i></span></li>
+          <li><span class="dot" style="background:#C63E2E"></span><span class="sw"><b>Ketchup Red</b><i>#C63E2E</i></span></li>
+          <li><span class="dot" style="background:#F6E7C8"></span><span class="sw"><b>Mozzarella Cream</b><i>#F6E7C8</i></span></li>
+          <li><span class="dot" style="background:#F3D45E"></span><span class="sw"><b>Lemonade Yellow</b><i>#F3D45E</i></span></li>
+          <li><span class="dot" style="background:#7BA05B"></span><span class="sw"><b>Parsley Green</b><i>#7BA05B</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="04" data-part="street" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 04 — Seed Hotteok &amp; Yuja Tea · 씨앗 호떡 팬 &amp; 따뜻한 유자차. Open color reference.">
+  <div class="thumb">
+    <img src="images/04.jpg" alt="Finished color example: Seed Hotteok &amp; Yuja Tea (씨앗 호떡 팬 &amp; 따뜻한 유자차)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 04</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-street">Street Food</p>
+    <h2 class="title">Seed Hotteok &amp; Yuja Tea</h2>
+    <p class="ko" lang="ko">씨앗 호떡 팬 &amp; 따뜻한 유자차</p>
+    <p class="desc">Seed-studded hotteok sizzle to a deep caramel brown on a winter griddle, hiding a molten cinnamon-sugar center inside; beside them, yuja tea glows amber with thin citrus slices.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D7964E"></span><span class="sw"><b>Griddle Gold</b><i>#D7964E</i></span></li>
+          <li><span class="dot" style="background:#E7B44C"></span><span class="sw"><b>Yuja Amber</b><i>#E7B44C</i></span></li>
+          <li><span class="dot" style="background:#A96B3F"></span><span class="sw"><b>Cinnamon Brown</b><i>#A96B3F</i></span></li>
+          <li><span class="dot" style="background:#F7E3B5"></span><span class="sw"><b>Butter Cream</b><i>#F7E3B5</i></span></li>
+          <li><span class="dot" style="background:#C7DDE2"></span><span class="sw"><b>Snow Blue</b><i>#C7DDE2</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="05" data-part="street" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 05 — Late-Night Ramyeon Bowl · 편의점 야간 라면 한 그릇. Open color reference.">
+  <div class="thumb">
+    <img src="images/05.jpg" alt="Finished color example: Late-Night Ramyeon Bowl (편의점 야간 라면 한 그릇)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 05</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-street">Street Food</p>
+    <h2 class="title">Late-Night Ramyeon Bowl</h2>
+    <p class="ko" lang="ko">편의점 야간 라면 한 그릇</p>
+    <p class="desc">At midnight in a convenience store, ramyeon turns fiery orange-red in its broth, topped with a runny egg and scallions, with crisp kimchi and a triangle gimbap unwrapped on the side.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#E0612F"></span><span class="sw"><b>Ramyeon Broth</b><i>#E0612F</i></span></li>
+          <li><span class="dot" style="background:#E8B54B"></span><span class="sw"><b>Noodle Gold</b><i>#E8B54B</i></span></li>
+          <li><span class="dot" style="background:#F2C33D"></span><span class="sw"><b>Yolk Yellow</b><i>#F2C33D</i></span></li>
+          <li><span class="dot" style="background:#243C54"></span><span class="sw"><b>Night Navy</b><i>#243C54</i></span></li>
+          <li><span class="dot" style="background:#6E9A4A"></span><span class="sw"><b>Scallion Green</b><i>#6E9A4A</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="06" data-part="street" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 06 — Dalgona Candy Tray · 달고나 뽑기 판 &amp; 옛날 과자 트레이. Open color reference.">
+  <div class="thumb">
+    <img src="images/06.jpg" alt="Finished color example: Dalgona Candy Tray (달고나 뽑기 판 &amp; 옛날 과자 트레이)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 06</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-street">Street Food</p>
+    <h2 class="title">Dalgona Candy Tray</h2>
+    <p class="ko" lang="ko">달고나 뽑기 판 &amp; 옛날 과자 트레이</p>
+    <p class="desc">Dalgona candy is amber honeycomb toffee, glossy and glassy once the sugar melts; here it is pressed into stars, hearts, and umbrellas beside a tray of retro snacks.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D69A3F"></span><span class="sw"><b>Dalgona Amber</b><i>#D69A3F</i></span></li>
+          <li><span class="dot" style="background:#9A5F2C"></span><span class="sw"><b>Toffee Brown</b><i>#9A5F2C</i></span></li>
+          <li><span class="dot" style="background:#F5E3B8"></span><span class="sw"><b>Sugar Cream</b><i>#F5E3B8</i></span></li>
+          <li><span class="dot" style="background:#C9553C"></span><span class="sw"><b>Snack Red</b><i>#C9553C</i></span></li>
+          <li><span class="dot" style="background:#B9BDBD"></span><span class="sw"><b>Tray Silver</b><i>#B9BDBD</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="07" data-part="street" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 07 — Street Toast &amp; Strawberry Milk · 길거리 토스트 &amp; 딸기우유. Open color reference.">
+  <div class="thumb">
+    <img src="images/07.jpg" alt="Finished color example: Street Toast &amp; Strawberry Milk (길거리 토스트 &amp; 딸기우유)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 07</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-street">Street Food</p>
+    <h2 class="title">Street Toast &amp; Strawberry Milk</h2>
+    <p class="ko" lang="ko">길거리 토스트 &amp; 딸기우유</p>
+    <p class="desc">Thick toast is griddled golden with egg and vegetables, its edges toasted butter-brown; a bottle of sweet pink strawberry milk finishes the Korean street breakfast.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D9984B"></span><span class="sw"><b>Toast Gold</b><i>#D9984B</i></span></li>
+          <li><span class="dot" style="background:#F1C74C"></span><span class="sw"><b>Egg Yellow</b><i>#F1C74C</i></span></li>
+          <li><span class="dot" style="background:#E88FA3"></span><span class="sw"><b>Strawberry Pink</b><i>#E88FA3</i></span></li>
+          <li><span class="dot" style="background:#FBEFE0"></span><span class="sw"><b>Milk Cream</b><i>#FBEFE0</i></span></li>
+          <li><span class="dot" style="background:#86AB5A"></span><span class="sw"><b>Lettuce Green</b><i>#86AB5A</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="08" data-part="street" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 08 — Gwangjang Bindaetteok &amp; Gimbap · 광장시장 빈대떡 &amp; 마약김밥. Open color reference.">
+  <div class="thumb">
+    <img src="images/08.jpg" alt="Finished color example: Gwangjang Bindaetteok &amp; Gimbap (광장시장 빈대떡 &amp; 마약김밥)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 08</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-street">Street Food</p>
+    <h2 class="title">Gwangjang Bindaetteok &amp; Gimbap</h2>
+    <p class="ko" lang="ko">광장시장 빈대떡 &amp; 마약김밥</p>
+    <p class="desc">Gwangjang Market&#x27;s mung-bean bindaetteok fry into lacy golden-brown pancakes with crisp edges, served with tiny sesame-oil-glossed &#x27;drug&#x27; gimbap and a dark soy dipping sauce.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D19A4B"></span><span class="sw"><b>Pancake Gold</b><i>#D19A4B</i></span></li>
+          <li><span class="dot" style="background:#9CA35B"></span><span class="sw"><b>Mung Bean Green</b><i>#9CA35B</i></span></li>
+          <li><span class="dot" style="background:#8A4B2A"></span><span class="sw"><b>Soy Sauce Brown</b><i>#8A4B2A</i></span></li>
+          <li><span class="dot" style="background:#F3E1B8"></span><span class="sw"><b>Sesame Cream</b><i>#F3E1B8</i></span></li>
+          <li><span class="dot" style="background:#C7462E"></span><span class="sw"><b>Chili Red</b><i>#C7462E</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="09" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 09 — Cafe Dessert Table · 한국 감성 디저트 카페. Open color reference.">
+  <div class="thumb">
+    <img src="images/09.jpg" alt="Finished color example: Cafe Dessert Table (한국 감성 디저트 카페)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 09</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Cafe Dessert Table</h2>
+    <p class="ko" lang="ko">한국 감성 디저트 카페</p>
+    <p class="desc">A Korean cafe window table: milky pink strawberry bingsu trails across shaved ice, a croffle bakes to golden brown, a butter-brown croissant rests on its plate, and dalgona coffee shows its caramel-and-cream layers.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#E98A9A"></span><span class="sw"><b>Strawberry Pink</b><i>#E98A9A</i></span></li>
+          <li><span class="dot" style="background:#FBF0DE"></span><span class="sw"><b>Whipped Cream</b><i>#FBF0DE</i></span></li>
+          <li><span class="dot" style="background:#D18E44"></span><span class="sw"><b>Croffle Gold</b><i>#D18E44</i></span></li>
+          <li><span class="dot" style="background:#B5763E"></span><span class="sw"><b>Dalgona Caramel</b><i>#B5763E</i></span></li>
+          <li><span class="dot" style="background:#BFD9EA"></span><span class="sw"><b>Window Sky</b><i>#BFD9EA</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="10" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 10 — Injeolmi &amp; Pat Bingsu · 인절미 빙수 &amp; 전통 팥빙수. Open color reference.">
+  <div class="thumb">
+    <img src="images/10.jpg" alt="Finished color example: Injeolmi &amp; Pat Bingsu (인절미 빙수 &amp; 전통 팥빙수)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 10</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Injeolmi &amp; Pat Bingsu</h2>
+    <p class="ko" lang="ko">인절미 빙수 &amp; 전통 팥빙수</p>
+    <p class="desc">Injeolmi bingsu is buried under nutty soybean powder and chewy rice cake, while pat bingsu runs deep red-brown with sweetened azuki beans — both piled over snowy milk ice.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D9A65A"></span><span class="sw"><b>Injeolmi Tan</b><i>#D9A65A</i></span></li>
+          <li><span class="dot" style="background:#8C3B33"></span><span class="sw"><b>Red Bean Maroon</b><i>#8C3B33</i></span></li>
+          <li><span class="dot" style="background:#FAF2E4"></span><span class="sw"><b>Snow Milk</b><i>#FAF2E4</i></span></li>
+          <li><span class="dot" style="background:#F3E0BC"></span><span class="sw"><b>Rice Cake Cream</b><i>#F3E0BC</i></span></li>
+          <li><span class="dot" style="background:#A9402F"></span><span class="sw"><b>Jujube Red</b><i>#A9402F</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="11" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 11 — Yakgwa &amp; Gaeseong Juak · 약과 &amp; 개성주악 소반 한 상. Open color reference.">
+  <div class="thumb">
+    <img src="images/11.jpg" alt="Finished color example: Yakgwa &amp; Gaeseong Juak (약과 &amp; 개성주악 소반 한 상)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 11</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Yakgwa &amp; Gaeseong Juak</h2>
+    <p class="ko" lang="ko">약과 &amp; 개성주악 소반 한 상</p>
+    <p class="desc">Yakgwa and gaeseong juak shine with honey-syrup glaze, deep amber to chestnut brown; a small celadon tea cup and calm pine-green accents keep the traditional dessert table quiet.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#C8873B"></span><span class="sw"><b>Honey Amber</b><i>#C8873B</i></span></li>
+          <li><span class="dot" style="background:#9B5B24"></span><span class="sw"><b>Deep Syrup</b><i>#9B5B24</i></span></li>
+          <li><span class="dot" style="background:#E3C48E"></span><span class="sw"><b>Sesame Tan</b><i>#E3C48E</i></span></li>
+          <li><span class="dot" style="background:#5F7A4A"></span><span class="sw"><b>Pine Green</b><i>#5F7A4A</i></span></li>
+          <li><span class="dot" style="background:#8C5A3A"></span><span class="sw"><b>Tea Brown</b><i>#8C5A3A</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="12" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 12 — Fatcaron Display Case · 뚱카롱 쇼케이스. Open color reference.">
+  <div class="thumb">
+    <img src="images/12.jpg" alt="Finished color example: Fatcaron Display Case (뚱카롱 쇼케이스)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 12</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Fatcaron Display Case</h2>
+    <p class="ko" lang="ko">뚱카롱 쇼케이스</p>
+    <p class="desc">Fatcarons — Korea&#x27;s extra-thick macarons — line a cafe display case in pastel pink, mint, lavender, and lemon, with a generous cream filling between soft shells.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F2A7B8"></span><span class="sw"><b>Fatcaron Pink</b><i>#F2A7B8</i></span></li>
+          <li><span class="dot" style="background:#BFE0C8"></span><span class="sw"><b>Mint Cream</b><i>#BFE0C8</i></span></li>
+          <li><span class="dot" style="background:#C9B3D9"></span><span class="sw"><b>Lavender</b><i>#C9B3D9</i></span></li>
+          <li><span class="dot" style="background:#F5D97A"></span><span class="sw"><b>Lemon Yellow</b><i>#F5D97A</i></span></li>
+          <li><span class="dot" style="background:#8A5A3C"></span><span class="sw"><b>Cocoa Brown</b><i>#8A5A3C</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="13" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 13 — Strawberry Cream Cake &amp; Einspänner · 딸기 생크림 케이크 &amp; 아인슈페너. Open color reference.">
+  <div class="thumb">
+    <img src="images/13.jpg" alt="Finished color example: Strawberry Cream Cake &amp; Einspänner (딸기 생크림 케이크 &amp; 아인슈페너)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 13</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Strawberry Cream Cake &amp; Einspänner</h2>
+    <p class="ko" lang="ko">딸기 생크림 케이크 &amp; 아인슈페너</p>
+    <p class="desc">Strawberry cream cake shows bright red fruit between layers of whipped white cream and golden sponge; beside it, einspänner coffee hides under a tall cap of whipped cream.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D63C42"></span><span class="sw"><b>Berry Red</b><i>#D63C42</i></span></li>
+          <li><span class="dot" style="background:#FBF1DF"></span><span class="sw"><b>Whipped Cream</b><i>#FBF1DF</i></span></li>
+          <li><span class="dot" style="background:#E7BC72"></span><span class="sw"><b>Sponge Gold</b><i>#E7BC72</i></span></li>
+          <li><span class="dot" style="background:#7B4B2A"></span><span class="sw"><b>Coffee Brown</b><i>#7B4B2A</i></span></li>
+          <li><span class="dot" style="background:#BFD9EA"></span><span class="sw"><b>Window Blue</b><i>#BFD9EA</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="14" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 14 — Tanghulu Skewers &amp; Iced Ade · 탕후루 꼬치 &amp; 아이스 에이드. Open color reference.">
+  <div class="thumb">
+    <img src="images/14.jpg" alt="Finished color example: Tanghulu Skewers &amp; Iced Ade (탕후루 꼬치 &amp; 아이스 에이드)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 14</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Tanghulu Skewers &amp; Iced Ade</h2>
+    <p class="ko" lang="ko">탕후루 꼬치 &amp; 아이스 에이드</p>
+    <p class="desc">Tanghulu skewers are dipped in sugar syrup, so strawberries, tangerines, and green grapes shine with a glassy red-orange glaze; iced ades glow lemon-yellow and pink beside them.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D63F35"></span><span class="sw"><b>Candy Gloss Red</b><i>#D63F35</i></span></li>
+          <li><span class="dot" style="background:#E98A3B"></span><span class="sw"><b>Tangerine Orange</b><i>#E98A3B</i></span></li>
+          <li><span class="dot" style="background:#A6C060"></span><span class="sw"><b>Grape Green</b><i>#A6C060</i></span></li>
+          <li><span class="dot" style="background:#F4D35E"></span><span class="sw"><b>Lemon Ade</b><i>#F4D35E</i></span></li>
+          <li><span class="dot" style="background:#F2A9A0"></span><span class="sw"><b>Awning Pink</b><i>#F2A9A0</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="15" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 15 — Matcha Latte &amp; Tiramisu · 말차 라떼 &amp; 수제 티라미수. Open color reference.">
+  <div class="thumb">
+    <img src="images/15.jpg" alt="Finished color example: Matcha Latte &amp; Tiramisu (말차 라떼 &amp; 수제 티라미수)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 15</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Matcha Latte &amp; Tiramisu</h2>
+    <p class="ko" lang="ko">말차 라떼 &amp; 수제 티라미수</p>
+    <p class="desc">Matcha latte swirls earthy green with cold milk, and glossy tiramisu wears a dusting of dark cocoa over mascarpone cream — a quiet window-seat moment.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#7FA05A"></span><span class="sw"><b>Matcha Green</b><i>#7FA05A</i></span></li>
+          <li><span class="dot" style="background:#B9CC8E"></span><span class="sw"><b>Latte Mist</b><i>#B9CC8E</i></span></li>
+          <li><span class="dot" style="background:#6B4A34"></span><span class="sw"><b>Cocoa Dust</b><i>#6B4A34</i></span></li>
+          <li><span class="dot" style="background:#F7EBD3"></span><span class="sw"><b>Mascarpone Cream</b><i>#F7EBD3</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="16" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 16 — Traditional Tea House Trio · 전통 찻집 오미자차·대추차·다식. Open color reference.">
+  <div class="thumb">
+    <img src="images/16.jpg" alt="Finished color example: Traditional Tea House Trio (전통 찻집 오미자차·대추차·다식)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 16</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Traditional Tea House Trio</h2>
+    <p class="ko" lang="ko">전통 찻집 오미자차·대추차·다식</p>
+    <p class="desc">At a hanok tea house, omija tea pours a bright coral red, jujube tea a warm amber-brown, and pressed dasik cookies show soft green and rosy tones on a dark wooden tray.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#C2474B"></span><span class="sw"><b>Omija Red</b><i>#C2474B</i></span></li>
+          <li><span class="dot" style="background:#B5652E"></span><span class="sw"><b>Jujube Amber</b><i>#B5652E</i></span></li>
+          <li><span class="dot" style="background:#9BB06B"></span><span class="sw"><b>Dasik Green</b><i>#9BB06B</i></span></li>
+          <li><span class="dot" style="background:#E7B7B0"></span><span class="sw"><b>Dasik Pink</b><i>#E7B7B0</i></span></li>
+          <li><span class="dot" style="background:#7A5039"></span><span class="sw"><b>Hanok Wood</b><i>#7A5039</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="17" data-part="cafe" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 17 — Seongsu Bakery Bread Tray · 성수동 베이커리 빵 트레이. Open color reference.">
+  <div class="thumb">
+    <img src="images/17.jpg" alt="Finished color example: Seongsu Bakery Bread Tray (성수동 베이커리 빵 트레이)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 17</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-cafe">Cafe &amp; Desserts</p>
+    <h2 class="title">Seongsu Bakery Bread Tray</h2>
+    <p class="ko" lang="ko">성수동 베이커리 빵 트레이</p>
+    <p class="desc">A Seongsu bakery tray overflows with golden soboro bread, glossy brown danpatppang, and mammoth bread — all warm crust tones against pale butter and a linen liner.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D9A04F"></span><span class="sw"><b>Soboro Gold</b><i>#D9A04F</i></span></li>
+          <li><span class="dot" style="background:#A9683A"></span><span class="sw"><b>Crust Brown</b><i>#A9683A</i></span></li>
+          <li><span class="dot" style="background:#8E4A34"></span><span class="sw"><b>Sweet Bean</b><i>#8E4A34</i></span></li>
+          <li><span class="dot" style="background:#F7E4BA"></span><span class="sw"><b>Butter Cream</b><i>#F7E4BA</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="18" data-part="home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 18 — Dolsot Bibimbap &amp; Banchan · 돌솥비빔밥 &amp; 반찬 소반. Open color reference.">
+  <div class="thumb">
+    <img src="images/18.jpg" alt="Finished color example: Dolsot Bibimbap &amp; Banchan (돌솥비빔밥 &amp; 반찬 소반)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 18</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-home">Home Meals</p>
+    <h2 class="title">Dolsot Bibimbap &amp; Banchan</h2>
+    <p class="ko" lang="ko">돌솥비빔밥 &amp; 반찬 소반</p>
+    <p class="desc">A bubbling dolsot bibimbap: gochujang-red sauce, neatly arranged carrots, spinach, bean sprouts, and mushrooms, and a sunny egg yolk over a black stone pot.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#C8452C"></span><span class="sw"><b>Gochujang Red</b><i>#C8452C</i></span></li>
+          <li><span class="dot" style="background:#6F994F"></span><span class="sw"><b>Spinach Green</b><i>#6F994F</i></span></li>
+          <li><span class="dot" style="background:#E58B3A"></span><span class="sw"><b>Carrot Orange</b><i>#E58B3A</i></span></li>
+          <li><span class="dot" style="background:#F2C43D"></span><span class="sw"><b>Yolk Gold</b><i>#F2C43D</i></span></li>
+          <li><span class="dot" style="background:#F5E3BC"></span><span class="sw"><b>Sesame Cream</b><i>#F5E3BC</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="19" data-part="home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 19 — Kimchi Jjigae &amp; Rolled Omelet · 김치찌개 &amp; 계란말이 집밥. Open color reference.">
+  <div class="thumb">
+    <img src="images/19.jpg" alt="Finished color example: Kimchi Jjigae &amp; Rolled Omelet (김치찌개 &amp; 계란말이 집밥)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 19</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-home">Home Meals</p>
+    <h2 class="title">Kimchi Jjigae &amp; Rolled Omelet</h2>
+    <p class="ko" lang="ko">김치찌개 &amp; 계란말이 집밥</p>
+    <p class="desc">Kimchi jjigae glows deep red-orange with softened kimchi and tofu cubes, served alongside a golden rolled omelet (gyeran-mari) and a bowl of hot white rice.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#C24A2E"></span><span class="sw"><b>Kimchi Stew Red</b><i>#C24A2E</i></span></li>
+          <li><span class="dot" style="background:#F3E6C8"></span><span class="sw"><b>Tofu Cream</b><i>#F3E6C8</i></span></li>
+          <li><span class="dot" style="background:#F0C74E"></span><span class="sw"><b>Egg Yellow</b><i>#F0C74E</i></span></li>
+          <li><span class="dot" style="background:#33493A"></span><span class="sw"><b>Seaweed Green</b><i>#33493A</i></span></li>
+          <li><span class="dot" style="background:#FAF3E2"></span><span class="sw"><b>Steamed Rice</b><i>#FAF3E2</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="20" data-part="home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 20 — Sundubu Jjigae &amp; Pot Rice · 순두부찌개 뚝배기 &amp; 솥밥. Open color reference.">
+  <div class="thumb">
+    <img src="images/20.jpg" alt="Finished color example: Sundubu Jjigae &amp; Pot Rice (순두부찌개 뚝배기 &amp; 솥밥)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 20</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-home">Home Meals</p>
+    <h2 class="title">Sundubu Jjigae &amp; Pot Rice</h2>
+    <p class="ko" lang="ko">순두부찌개 뚝배기 &amp; 솥밥</p>
+    <p class="desc">Sundubu jjigae blushes red-orange with chili oil around soft white tofu curds and a fresh egg, while freshly steamed pot rice stays pure white beside it.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D2542B"></span><span class="sw"><b>Sundubu Red</b><i>#D2542B</i></span></li>
+          <li><span class="dot" style="background:#F7EBD0"></span><span class="sw"><b>Tofu Cream</b><i>#F7EBD0</i></span></li>
+          <li><span class="dot" style="background:#6E9A4A"></span><span class="sw"><b>Scallion Green</b><i>#6E9A4A</i></span></li>
+          <li><span class="dot" style="background:#4A4038"></span><span class="sw"><b>Stone Pot Black</b><i>#4A4038</i></span></li>
+          <li><span class="dot" style="background:#FAF3E2"></span><span class="sw"><b>Rice White</b><i>#FAF3E2</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="21" data-part="home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 21 — Samgyeopsal Lettuce Wraps · 삼겹살 쌈 한 상. Open color reference.">
+  <div class="thumb">
+    <img src="images/21.jpg" alt="Finished color example: Samgyeopsal Lettuce Wraps (삼겹살 쌈 한 상)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 21</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-home">Home Meals</p>
+    <h2 class="title">Samgyeopsal Lettuce Wraps</h2>
+    <p class="ko" lang="ko">삼겹살 쌈 한 상</p>
+    <p class="desc">Thick pork belly strips char to caramel brown on the tabletop grill; bright green lettuce leaves, garlic, ssamjang paste, and scallion salad build each wrap.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#C96B3E"></span><span class="sw"><b>Grilled Pork</b><i>#C96B3E</i></span></li>
+          <li><span class="dot" style="background:#7FA857"></span><span class="sw"><b>Lettuce Green</b><i>#7FA857</i></span></li>
+          <li><span class="dot" style="background:#7B4526"></span><span class="sw"><b>Ssamjang Brown</b><i>#7B4526</i></span></li>
+          <li><span class="dot" style="background:#F3E3BC"></span><span class="sw"><b>Garlic Cream</b><i>#F3E3BC</i></span></li>
+          <li><span class="dot" style="background:#D9B26A"></span><span class="sw"><b>Sesame Gold</b><i>#D9B26A</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="22" data-part="home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 22 — Dakgalbi Skillet &amp; Fried Rice · 닭갈비 철판 &amp; 볶음밥. Open color reference.">
+  <div class="thumb">
+    <img src="images/22.jpg" alt="Finished color example: Dakgalbi Skillet &amp; Fried Rice (닭갈비 철판 &amp; 볶음밥)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 22</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-home">Home Meals</p>
+    <h2 class="title">Dakgalbi Skillet &amp; Fried Rice</h2>
+    <p class="ko" lang="ko">닭갈비 철판 &amp; 볶음밥</p>
+    <p class="desc">Dakgalbi — spicy stir-fried chicken — turns gochujang red with cabbage and rice cakes on a black skillet; at the end, fried rice is crowned with melted yellow cheese.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D0462C"></span><span class="sw"><b>Dakgalbi Red</b><i>#D0462C</i></span></li>
+          <li><span class="dot" style="background:#94B263"></span><span class="sw"><b>Cabbage Green</b><i>#94B263</i></span></li>
+          <li><span class="dot" style="background:#F6E8C4"></span><span class="sw"><b>Rice Cake Cream</b><i>#F6E8C4</i></span></li>
+          <li><span class="dot" style="background:#F0C55A"></span><span class="sw"><b>Cheese Gold</b><i>#F0C55A</i></span></li>
+          <li><span class="dot" style="background:#3C3C3C"></span><span class="sw"><b>Skillet Black</b><i>#3C3C3C</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="23" data-part="home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 23 — Rainy-Day Haemul Pajeon &amp; Muk · 비 오는 날 해물파전 &amp; 도토리묵. Open color reference.">
+  <div class="thumb">
+    <img src="images/23.jpg" alt="Finished color example: Rainy-Day Haemul Pajeon &amp; Muk (비 오는 날 해물파전 &amp; 도토리묵)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 23</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-home">Home Meals</p>
+    <h2 class="title">Rainy-Day Haemul Pajeon &amp; Muk</h2>
+    <p class="ko" lang="ko">비 오는 날 해물파전 &amp; 도토리묵</p>
+    <p class="desc">On a rainy day, haemul pajeon fries to a golden-brown edge with visible green scallions and seafood, served with dark acorn jelly and soy sauce while rain streaks the window blue.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#D9A04B"></span><span class="sw"><b>Pajeon Gold</b><i>#D9A04B</i></span></li>
+          <li><span class="dot" style="background:#6F9A4A"></span><span class="sw"><b>Scallion Green</b><i>#6F9A4A</i></span></li>
+          <li><span class="dot" style="background:#8A6A4C"></span><span class="sw"><b>Acorn Jelly</b><i>#8A6A4C</i></span></li>
+          <li><span class="dot" style="background:#6C3B24"></span><span class="sw"><b>Soy Sauce</b><i>#6C3B24</i></span></li>
+          <li><span class="dot" style="background:#A9C7D1"></span><span class="sw"><b>Rainy Sky</b><i>#A9C7D1</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="24" data-part="home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 24 — Naengmyeon &amp; Mandu · 여름 냉면 &amp; 만두. Open color reference.">
+  <div class="thumb">
+    <img src="images/24.jpg" alt="Finished color example: Naengmyeon &amp; Mandu (여름 냉면 &amp; 만두)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 24</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-home">Home Meals</p>
+    <h2 class="title">Naengmyeon &amp; Mandu</h2>
+    <p class="ko" lang="ko">여름 냉면 &amp; 만두</p>
+    <p class="desc">Naengmyeon&#x27;s icy broth is pale and frosty, deep brown buckwheat noodles curl beneath a sliced egg and cucumber, and steamed mandu stay snow-white beside it.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#DCE9E8"></span><span class="sw"><b>Icy Broth</b><i>#DCE9E8</i></span></li>
+          <li><span class="dot" style="background:#8C7A5A"></span><span class="sw"><b>Buckwheat Noodle</b><i>#8C7A5A</i></span></li>
+          <li><span class="dot" style="background:#86AE5A"></span><span class="sw"><b>Cucumber Green</b><i>#86AE5A</i></span></li>
+          <li><span class="dot" style="background:#C4452D"></span><span class="sw"><b>Chili Red</b><i>#C4452D</i></span></li>
+          <li><span class="dot" style="background:#F2C43D"></span><span class="sw"><b>Egg Yolk</b><i>#F2C43D</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="25" data-part="home" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 25 — Samgyetang &amp; Kkakdugi · 삼계탕 뚝배기 &amp; 깍두기. Open color reference.">
+  <div class="thumb">
+    <img src="images/25.jpg" alt="Finished color example: Samgyetang &amp; Kkakdugi (삼계탕 뚝배기 &amp; 깍두기)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 25</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-home">Home Meals</p>
+    <h2 class="title">Samgyetang &amp; Kkakdugi</h2>
+    <p class="ko" lang="ko">삼계탕 뚝배기 &amp; 깍두기</p>
+    <p class="desc">Samgyetang simmers to a creamy ginseng-gold broth with a whole young chicken, bright red jujube and green onion, served with spicy red kkakdugi radish cubes.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F3E2B8"></span><span class="sw"><b>Ginseng Broth</b><i>#F3E2B8</i></span></li>
+          <li><span class="dot" style="background:#F7E8C9"></span><span class="sw"><b>Chicken Cream</b><i>#F7E8C9</i></span></li>
+          <li><span class="dot" style="background:#9E2F2C"></span><span class="sw"><b>Jujube Red</b><i>#9E2F2C</i></span></li>
+          <li><span class="dot" style="background:#D9C49E"></span><span class="sw"><b>Ginseng Tan</b><i>#D9C49E</i></span></li>
+          <li><span class="dot" style="background:#D24E35"></span><span class="sw"><b>Kkakdugi Red</b><i>#D24E35</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="26" data-part="late" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 26 — Han River Chimaek Picnic · 한강 피크닉 치맥. Open color reference.">
+  <div class="thumb">
+    <img src="images/26.jpg" alt="Finished color example: Han River Chimaek Picnic (한강 피크닉 치맥)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 26</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-late">Late-Night</p>
+    <h2 class="title">Han River Chimaek Picnic</h2>
+    <p class="ko" lang="ko">한강 피크닉 치맥</p>
+    <p class="desc">A Han River picnic at sunset: golden fried chicken and glossy yangnyeom-red chicken share a box with pickled radish and amber beer, under a pink-purple sky.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#C33F2C"></span><span class="sw"><b>Yangnyeom Red</b><i>#C33F2C</i></span></li>
+          <li><span class="dot" style="background:#DFA24E"></span><span class="sw"><b>Fried Chicken Gold</b><i>#DFA24E</i></span></li>
+          <li><span class="dot" style="background:#E9B64C"></span><span class="sw"><b>Beer Amber</b><i>#E9B64C</i></span></li>
+          <li><span class="dot" style="background:#F5EDD8"></span><span class="sw"><b>Pickled Radish</b><i>#F5EDD8</i></span></li>
+          <li><span class="dot" style="background:#E9B7A8"></span><span class="sw"><b>Sunset Pink</b><i>#E9B7A8</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="27" data-part="late" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 27 — Jokbal Bossam &amp; Jaengban-guksu · 족발·보쌈 보드 &amp; 쟁반국수. Open color reference.">
+  <div class="thumb">
+    <img src="images/27.jpg" alt="Finished color example: Jokbal Bossam &amp; Jaengban-guksu (족발·보쌈 보드 &amp; 쟁반국수)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 27</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-late">Late-Night</p>
+    <h2 class="title">Jokbal Bossam &amp; Jaengban-guksu</h2>
+    <p class="ko" lang="ko">족발·보쌈 보드 &amp; 쟁반국수</p>
+    <p class="desc">Jokbal braises to glossy brown, sliced bossam stays pale and tender, and wrap lettuce, kimchi, and a tray of spicy jaengban-guksu add fresh greens and nutty sauce.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#9B6342"></span><span class="sw"><b>Braised Pork</b><i>#9B6342</i></span></li>
+          <li><span class="dot" style="background:#E9C9A8"></span><span class="sw"><b>Sliced Pork Cream</b><i>#E9C9A8</i></span></li>
+          <li><span class="dot" style="background:#86AA5B"></span><span class="sw"><b>Lettuce Green</b><i>#86AA5B</i></span></li>
+          <li><span class="dot" style="background:#CB4B2E"></span><span class="sw"><b>Kimchi Red</b><i>#CB4B2E</i></span></li>
+          <li><span class="dot" style="background:#D9B77A"></span><span class="sw"><b>Noodle Gold</b><i>#D9B77A</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="28" data-part="late" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 28 — Corn Cheese &amp; Steamed Egg Pocha · 콘치즈 &amp; 계란찜 포차 안주. Open color reference.">
+  <div class="thumb">
+    <img src="images/28.jpg" alt="Finished color example: Corn Cheese &amp; Steamed Egg Pocha (콘치즈 &amp; 계란찜 포차 안주)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 28</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-late">Late-Night</p>
+    <h2 class="title">Corn Cheese &amp; Steamed Egg Pocha</h2>
+    <p class="ko" lang="ko">콘치즈 &amp; 계란찜 포차 안주</p>
+    <p class="desc">At a pocha tent, corn cheese bubbles golden with melted cheese and sweet yellow corn, next to a fluffy golden steamed egg pot and a cold soda — warm late-night comfort.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#F2C540"></span><span class="sw"><b>Corn Yellow</b><i>#F2C540</i></span></li>
+          <li><span class="dot" style="background:#E7A54A"></span><span class="sw"><b>Melted Cheese</b><i>#E7A54A</i></span></li>
+          <li><span class="dot" style="background:#F4D98E"></span><span class="sw"><b>Steamed Egg Cream</b><i>#F4D98E</i></span></li>
+          <li><span class="dot" style="background:#7BA05B"></span><span class="sw"><b>Scallion Green</b><i>#7BA05B</i></span></li>
+          <li><span class="dot" style="background:#E98A7E"></span><span class="sw"><b>Pocha Pink</b><i>#E98A7E</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="29" data-part="late" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 29 — Gamjatang Dinner Table · 감자탕 &amp; 공깃밥 저녁 식탁. Open color reference.">
+  <div class="thumb">
+    <img src="images/29.jpg" alt="Finished color example: Gamjatang Dinner Table (감자탕 &amp; 공깃밥 저녁 식탁)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 29</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-late">Late-Night</p>
+    <h2 class="title">Gamjatang Dinner Table</h2>
+    <p class="ko" lang="ko">감자탕 &amp; 공깃밥 저녁 식탁</p>
+    <p class="desc">Gamjatang&#x27;s perilla-seed broth turns creamy golden-brown around tender pork and potatoes, with greens and dried chili floating on top, served with a bowl of white rice.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#E8C88E"></span><span class="sw"><b>Broth Cream</b><i>#E8C88E</i></span></li>
+          <li><span class="dot" style="background:#A65F3B"></span><span class="sw"><b>Pork Brown</b><i>#A65F3B</i></span></li>
+          <li><span class="dot" style="background:#D9AE5C"></span><span class="sw"><b>Potato Gold</b><i>#D9AE5C</i></span></li>
+          <li><span class="dot" style="background:#6B8B4C"></span><span class="sw"><b>Perilla Green</b><i>#6B8B4C</i></span></li>
+          <li><span class="dot" style="background:#C84B2E"></span><span class="sw"><b>Chili Red</b><i>#C84B2E</i></span></li>
+    </ul>
+  </div>
+</article>
+
+    <article class="card" data-no="30" data-part="late" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Page 30 — Birthday Miyeokguk &amp; Morning Cake · 생일 미역국 &amp; 작은 케이크. Open color reference.">
+  <div class="thumb">
+    <img src="images/30.jpg" alt="Finished color example: Birthday Miyeokguk &amp; Morning Cake (생일 미역국 &amp; 작은 케이크)" width="900" height="900" loading="lazy" decoding="async">
+    <span class="badge">Page 30</span>
+    <span class="zoom" aria-hidden="true">Tap to zoom</span>
+  </div>
+  <div class="body">
+    <p class="part p-late">Late-Night</p>
+    <h2 class="title">Birthday Miyeokguk &amp; Morning Cake</h2>
+    <p class="ko" lang="ko">생일 미역국 &amp; 작은 케이크</p>
+    <p class="desc">Birthday morning: miyeokguk seaweed soup is a deep olive-green, served with white rice and a small cream cake topped with a strawberry and pastel party bunting.</p>
+    <ul class="palette" aria-label="Suggested marker colors">
+          <li><span class="dot" style="background:#4F6B4B"></span><span class="sw"><b>Miyeok Green</b><i>#4F6B4B</i></span></li>
+          <li><span class="dot" style="background:#C9A05C"></span><span class="sw"><b>Broth Gold</b><i>#C9A05C</i></span></li>
+          <li><span class="dot" style="background:#FBF1DE"></span><span class="sw"><b>Cake Cream</b><i>#FBF1DE</i></span></li>
+          <li><span class="dot" style="background:#E98A9A"></span><span class="sw"><b>Berry Pink</b><i>#E98A9A</i></span></li>
+          <li><span class="dot" style="background:#A9C7DA"></span><span class="sw"><b>Party Blue</b><i>#A9C7DA</i></span></li>
+    </ul>
+  </div>
+</article>
+  </section>
+  <p class="empty" id="empty" hidden>No pages in this chapter yet.</p>
+</main>
+
+<footer>
+  <p class="f-title">Studio Hanok · Cozy Korean Food Coloring Book</p>
+  <p>Page numbers match your book (pages 01–30). Tap any card to zoom in while you color.</p>
+  <p class="small">Alcohol markers, colored pencils, and gel pens all work well — try your palette on the swatch test page first.</p>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+  <button class="lb-btn lb-close" id="lb-close" type="button" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+  <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Previous page"><span aria-hidden="true">&#8249;</span></button>
+  <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Next page"><span aria-hidden="true">&#8250;</span></button>
+  <figure class="lb-figure" id="lb-figure">
+    <img id="lb-img" src="" alt="">
+  </figure>
+  <div class="lb-info">
+    <p class="lb-count" id="lb-count"></p>
+    <h2 id="lb-title"></h2>
+    <p class="lb-ko" id="lb-ko" lang="ko"></p>
+    <p class="lb-part" id="lb-part"></p>
+    <p class="lb-desc" id="lb-desc"></p>
+    <ul class="lb-palette" id="lb-palette" aria-label="Suggested marker colors"></ul>
+    <p class="lb-tip">Tap the arrows or swipe to browse · Esc to close</p>
+  </div>
+</div>
+
+<script>
+(function () {
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var pills = Array.prototype.slice.call(document.querySelectorAll('.pill'));
+  var lb = document.getElementById('lightbox');
+  var lbImg = document.getElementById('lb-img');
+  var lbCount = document.getElementById('lb-count');
+  var lbTitle = document.getElementById('lb-title');
+  var lbKo = document.getElementById('lb-ko');
+  var lbPart = document.getElementById('lb-part');
+  var lbDesc = document.getElementById('lb-desc');
+  var lbPal = document.getElementById('lb-palette');
+  var lbFigure = document.getElementById('lb-figure');
+  var btnClose = document.getElementById('lb-close');
+  var btnPrev = document.getElementById('lb-prev');
+  var btnNext = document.getElementById('lb-next');
+  var emptyMsg = document.getElementById('empty');
+  var visible = cards.slice();
+  var current = 0;
+  var lastFocus = null;
+
+  function applyFilter(part) {
+    visible = part === 'all' ? cards.slice() : cards.filter(function (c) { return c.dataset.part === part; });
+    cards.forEach(function (c) {
+      var show = visible.indexOf(c) !== -1;
+      if (show) { c.removeAttribute('hidden'); } else { c.setAttribute('hidden', ''); }
+    });
+    pills.forEach(function (p) {
+      var on = p.dataset.part === part;
+      p.classList.toggle('active', on);
+      p.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    emptyMsg.hidden = visible.length !== 0;
+  }
+
+  function fill(card) {
+    var img = card.querySelector('.thumb img');
+    var no = card.dataset.no;
+    lbImg.src = img.getAttribute('src');
+    lbImg.alt = img.getAttribute('alt');
+    lbCount.textContent = 'Page ' + no + ' of 30 · ' + (visible.indexOf(card) + 1) + ' of ' + visible.length + ' shown';
+    lbTitle.textContent = card.querySelector('.title').textContent;
+    lbKo.textContent = card.querySelector('.ko').textContent;
+    lbPart.textContent = card.querySelector('.part').textContent;
+    lbDesc.textContent = card.querySelector('.desc').textContent;
+    lbPal.innerHTML = '';
+    card.querySelectorAll('.palette li').forEach(function (li) {
+      var dot = li.querySelector('.dot');
+      var b = li.querySelector('b');
+      var i = li.querySelector('i');
+      var item = document.createElement('li');
+      var d = document.createElement('span');
+      d.className = 'dot';
+      d.style.background = dot.style.background;
+      var sw = document.createElement('span');
+      sw.className = 'sw';
+      var nb = document.createElement('b');
+      nb.textContent = b.textContent;
+      var nh = document.createElement('i');
+      nh.textContent = i.textContent;
+      sw.appendChild(nb); sw.appendChild(nh);
+      item.appendChild(d); item.appendChild(sw);
+      lbPal.appendChild(item);
+    });
+    lb.scrollTop = 0;
+  }
+
+  function openLightbox(card) {
+    lastFocus = card;
+    current = Math.max(0, visible.indexOf(card));
+    fill(card);
+    lb.hidden = false;
+    document.documentElement.classList.add('no-scroll');
+    window.requestAnimationFrame(function () { lb.classList.add('open'); });
+    btnClose.focus({ preventScroll: true });
+  }
+
+  function closeLightbox() {
+    lb.classList.remove('open');
+    lb.hidden = true;
+    document.documentElement.classList.remove('no-scroll');
+    if (lastFocus) { lastFocus.focus({ preventScroll: true }); }
+  }
+
+  function step(dir) {
+    if (!visible.length) return;
+    current = (current + dir + visible.length) % visible.length;
+    fill(visible[current]);
+  }
+
+  cards.forEach(function (card) {
+    card.addEventListener('click', function () { openLightbox(card); });
+    card.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLightbox(card); }
+    });
+  });
+
+  pills.forEach(function (p) {
+    p.addEventListener('click', function () {
+      applyFilter(p.dataset.part);
+      try { window.scrollTo({ top: document.querySelector('.filters').offsetTop, behavior: 'smooth' }); } catch (e) {}
+    });
+  });
+
+  btnClose.addEventListener('click', closeLightbox);
+  btnPrev.addEventListener('click', function () { step(-1); });
+  btnNext.addEventListener('click', function () { step(1); });
+  lb.addEventListener('click', function (e) { if (e.target === lb) closeLightbox(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (lb.hidden) return;
+    if (e.key === 'Escape') { closeLightbox(); }
+    else if (e.key === 'ArrowRight') { step(1); }
+    else if (e.key === 'ArrowLeft') { step(-1); }
+    else if (e.key === 'Tab') {
+      var f = [btnClose, btnPrev, btnNext];
+      var idx = f.indexOf(document.activeElement);
+      if (!e.shiftKey && idx === f.length - 1) { e.preventDefault(); f[0].focus(); }
+      else if (e.shiftKey && idx === 0) { e.preventDefault(); f[f.length - 1].focus(); }
+    }
+  });
+
+  var touchX = null, touchY = null;
+  lbFigure.addEventListener('touchstart', function (e) {
+    if (e.touches.length === 1) { touchX = e.touches[0].clientX; touchY = e.touches[0].clientY; }
+  }, { passive: true });
+  lbFigure.addEventListener('touchend', function (e) {
+    if (touchX === null) return;
+    var dx = e.changedTouches[0].clientX - touchX;
+    var dy = e.changedTouches[0].clientY - touchY;
+    if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)) { step(dx < 0 ? 1 : -1); }
+    touchX = null; touchY = null;
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>
